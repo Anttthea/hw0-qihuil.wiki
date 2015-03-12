@@ -4,10 +4,9 @@
 
 * this code was developed with python version `2.6.7`
 * with python `>= 2.0` all unicode support is automatic
-  only language that each letter in the language could be represented
-  as single unicode is supported, or else there may be deviations in highlight
-  locations of words depending on the number of the unicodes for representing
-  a character in that language. Tested on English, French, German and Spanish
+  there may be deviations in highlight locations of words depending on the number of
+  bytes for representing a character in that language. Tested on English, French, German 
+  and Spanish
 * to change the dictionary file, please specify dictionary_filename = 'dictionary_file.txt'
   in global. en.txt(english), fr.txt(French), de.txt(German) and es.txt(Spanish)
   dictionaries are provided.
@@ -28,12 +27,17 @@ As pre requisites you need
 ```
 python
 
->>> from grades import *
->>> grade(correct_answer,student_answer)
+>>> from grade import *
+>>> result = grade(correct_answer,student_answer)
+>>> print result
+[correct, blame, highlights]
 ```
 
 Example:
 
 ```
->>> from grades import *
->>> grade("That is my house.", "This is your house!")
+>>> from grade import *
+>>> result = grade("That is my house.", "This is your house!")
+>>> print result
+(False, None, [])
+```
