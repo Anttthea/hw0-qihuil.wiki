@@ -6,7 +6,7 @@
 * Tested on English, French, German and Spanish
 * To change the dictionary file, please use changeDictionary('dictionary_file.txt') in python. An example is given
   below. The dictionary files should be under the same folder as python files. The default dictionary of the program is en.txt(English) dictionary.
-* The dictionary files were taken from a scrabble game and it was found
+* The dictionary files were taken from a scrabble game and they were found
   in https://github.com/atebits/Words and was more complete than the
   the /usr/share/dict/words and for not depending on a unix system
 
