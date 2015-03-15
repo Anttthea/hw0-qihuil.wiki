@@ -3,8 +3,7 @@
 ## Notes
 
 * This code was developed with python version `2.7.6`
-* All unicode support is automatic
-  Tested on English, French, German and Spanish
+* Tested on English, French, German and Spanish
 * To change the dictionary file, please specify dictionary_filename = 'dictionary_file.txt'
   in global. en.txt(english) dictionary is provided
 * The dictionary files were taken from a scrabble game and it's found
