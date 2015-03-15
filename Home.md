@@ -69,3 +69,11 @@ Example:
 # word "mi" is in the provided dictionary "en.txt"
 (False, 'wrong_word', [((8, 10), (8, 10))])
 ```
+
+```
+>>> from grade import *
+>>> result = grade(u"über is not an English word", u"über is not an English ")
+>>> print result
+# for missing word at the end of the string, the missing location displayed in result is the end of the sentence
+(False, 'missing', [((23, 27), (23, 23))])
+```
