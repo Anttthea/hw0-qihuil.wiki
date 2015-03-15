@@ -4,8 +4,8 @@
 
 * This code was developed with python version `2.7.6`
 * Tested on English, French, German and Spanish
-* To change the dictionary file, please specify dictionary_filename = 'dictionary_file.txt'
-  in global. en.txt(english) dictionary is provided
+* To change the dictionary file, please use changeDictionary('dictionary_file.txt') in python. An example is given
+  below. The dictionary files should be under the same folder as python files. The default dictionary of the programe is en.txt(English) dictionary.
 * The dictionary files were taken from a scrabble game and it's found
   in https://github.com/atebits/Words and was more complete than the
   the /usr/share/dict/words and for not depending on a unix system
@@ -15,7 +15,7 @@
 
 As pre requisites you need
 
-* python '2.x`
+* python '2.x'
 
 ## Word Recognition
 
@@ -27,7 +27,7 @@ As pre requisites you need
 ## Unicode Support
 
 * The programme supports both byte and unicode format string. For unicode format, please specify the input string as u"string"
-* The dictionary vacabularies are read with utf-8 decoding
+* The dictionary vacabularies are read in with utf-8 decoding
 * For string regular expression pattern match, it's specified with unicode flag
 
 
@@ -50,3 +50,13 @@ Example:
 >>> print result
 (False, None, [])
 ```
+
+```
+>>> from grade import *
+>>> result = grade(u"abaissâme", u"abaissâmes")
+>>> print result
+(True, 'typo', [((0, 9), (0, 10))])
+>>> changeDictionary("fr.txt")
+>>> result = grade(u"abaissâme", u"abaissâmes")
+>>> print result
+(False, 'wrong_word', [((0, 9), (0, 10))])
